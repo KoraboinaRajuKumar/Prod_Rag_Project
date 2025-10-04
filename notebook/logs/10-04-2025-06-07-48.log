@@ -1,0 +1,3 @@
+[2025-10-04 06:08:11,841]  INFO rag_project  (line: 2) - This is info message
+[2025-10-04 06:08:59,390]  INFO rag_project  (line: 2) - This is info message
+[2025-10-04 06:08:59,390]  ERROR rag_project  (line: 3) - This is error message
