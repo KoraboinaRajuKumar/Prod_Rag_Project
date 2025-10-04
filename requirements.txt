@@ -6,4 +6,5 @@ pypdf
 faiss-cpu
 langchain-google-genai
 sentence-transformers
+structlog
 -e .
