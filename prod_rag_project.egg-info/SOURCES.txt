@@ -4,6 +4,7 @@ exception/__init__.py
 exception/custom_exception.py
 logger/__init__.py
 logger/custom_logger.py
+logger/structured_logging.py
 prod_rag_project.egg-info/PKG-INFO
 prod_rag_project.egg-info/SOURCES.txt
 prod_rag_project.egg-info/dependency_links.txt
