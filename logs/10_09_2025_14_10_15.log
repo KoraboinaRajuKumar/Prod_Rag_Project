@@ -1,0 +1,13 @@
+[2025-10-09 14:10:16,486]  INFO utils.model_loader  (line: 40) - {"timestamp": "2025-10-09T08:40:16.485363Z", "level": "info", "event": "Environment variables validated. Available keys: ['GOOGLE_API_KEY', 'GROQ_API_KEY']"}
+[2025-10-09 14:10:16,497]  INFO utils.model_loader  (line: 26) - {"timestamp": "2025-10-09T08:40:16.497408Z", "level": "info", "event": "Configuration loaded successfully. Config keys: ['faiss_db', 'embedding_model', 'retriever', 'llm']"}
+[2025-10-09 14:10:16,497]  INFO utils.model_loader  (line: 47) - {"timestamp": "2025-10-09T08:40:16.497408Z", "level": "info", "event": "Loading embedding model..."}
+[2025-10-09 14:10:16,548]  INFO utils.model_loader  (line: 40) - {"timestamp": "2025-10-09T08:40:16.548950Z", "level": "info", "event": "Environment variables validated. Available keys: ['GOOGLE_API_KEY', 'GROQ_API_KEY']"}
+[2025-10-09 14:10:16,550]  INFO utils.model_loader  (line: 26) - {"timestamp": "2025-10-09T08:40:16.550453Z", "level": "info", "event": "Configuration loaded successfully. Config keys: ['faiss_db', 'embedding_model', 'retriever', 'llm']"}
+[2025-10-09 14:10:16,550]  INFO utils.model_loader  (line: 47) - {"timestamp": "2025-10-09T08:40:16.550453Z", "level": "info", "event": "Loading embedding model..."}
+[2025-10-09 14:10:20,842]  INFO utils.model_loader  (line: 47) - {"timestamp": "2025-10-09T08:40:20.842376Z", "level": "info", "event": "Loading embedding model..."}
+[2025-10-09 14:10:33,195]  INFO faiss.loader  (line: 131) - Loading faiss with AVX2 support.
+[2025-10-09 14:10:33,729]  INFO faiss.loader  (line: 133) - Successfully loaded faiss with AVX2 support.
+[2025-10-09 14:10:33,745]  INFO utils.model_loader  (line: 40) - {"timestamp": "2025-10-09T08:40:33.745142Z", "level": "info", "event": "Environment variables validated. Available keys: ['GOOGLE_API_KEY', 'GROQ_API_KEY']"}
+[2025-10-09 14:10:33,753]  INFO utils.model_loader  (line: 26) - {"timestamp": "2025-10-09T08:40:33.753820Z", "level": "info", "event": "Configuration loaded successfully. Config keys: ['faiss_db', 'embedding_model', 'retriever', 'llm']"}
+[2025-10-09 14:10:33,753]  INFO utils.model_loader  (line: 62) - {"timestamp": "2025-10-09T08:40:33.753820Z", "level": "info", "event": "Loading LLM..."}
+[2025-10-09 14:10:33,753]  INFO utils.model_loader  (line: 76) - {"timestamp": "2025-10-09T08:40:33.753820Z", "level": "info", "event": "Loading LLM: provider=google, model=gemini-2.0-flash, temperature=0, max_tokens=2048"}
